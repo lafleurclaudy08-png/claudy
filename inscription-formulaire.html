@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teamchampion</title>
+</head>
+<body>
+    <h1>Formulaire d'inscription complet</h1>
+
+    <form action="#" method="post">
+
+        <!--GROUPE1-->
+
+        <fieldset>
+     
+            <legend>information personelle</legend>
+
+            <p>
+
+            <label for="civilite">civilite</label>
+
+            <select  id="civilite" name="civilite" required>
+
+                <option value="">--choisie--</option>
+
+                <option value="mr"> M.</option>
+
+                <option value="mme">Mme</option>
+
+                <option value="autre">Autre</option>
+
+                 </select>
+-                 </p>
+
+                 <p>
+                    <label for="nom">Nom*:</label>
+
+                    <input type="text" id="nom" name="nom" minlength="2" value="lafleur"required>
+
+                    </p>
+
+                    <p>
+                        <label for="prenom">prenom*:</label>
+
+                        <input type="text" id="prenom" name="prenom" minlength="2" value="claudy" required>
+
+                        </p>
+
+                        <p>
+                          <label for="dateNaissance">Date de naissance*:</label>
+                           
+                          <input type="date" id="dateNaissance" name="dateNaissance" max="1999-15-07" required>
+
+                          </p>
+
+                          </fieldset>
+
+                          <br>
+
+
+                          <!--DROUPE2-->
+
+                          <fieldset>
+
+                            <legend>coordonnèes</legend>
+
+                            <p>
+                              <label for="email"> Email</label>
+
+
+                              <input type="email" id="email" name="email" value="lafleurclaudy08@gmail.com" required>
+
+                              
+
+                                 </p>
+
+                                    <p>
+
+                                        <label for="telephone">Telephone*:</label>
+
+                                        <input type="telephone" id="telephone" name="telephone" pattern="\509[0-9]{8}" value="+50936925966" required>
+
+                                        </p>
+
+                                        <p>
+                                            <label for="ville"> Ville*:</label>
+
+                                            <input type="text" id="ville" name="ville" value="cays" required>
+                                            </p>
+
+                                            <p>
+                                                <label for="pays"> Pays*:</label>
+
+                                                <select id="pays" name="pays" required>
+
+                                                    <option value="haïti"> Haïti</option>
+
+                                                    <option value="france">France</option>
+
+                                                    <option value="canada">Canada</option>
+
+                                                    <option value="usa">Etats-Unis</option>
+
+                                                    </select>
+
+                                                    </p>
+
+                                                    </fieldset>
+
+                                                    <br>
+
+                                                    <!--GROUPE3-->
+
+                                                    <fieldset>
+
+                                                        <legend>formation</legend>
+
+                                                        <p>
+                                                            <label for="formation"> Formation choisie*:</label>
+
+                                                            <select id="formation" name="formation" required>
+
+                                                                <option value="htmlcss">HTML/CSS</option>
+
+                                                                <option value="javaScript">javaScript</option>
+
+                                                                <option value="react">React</option>
+
+                                                                <option value="pack">Pack complet</option>
+
+                                                                </select>
+                                                                </p>
+
+                                                                
+
+                                                                <p>
+                                                                  niveau actuel*:
+                                                                  </p>
+
+                                                                  <input type="radio" id="debutant" name="niveau" value="debutant" required>
+
+                                                                  <label for="debutant">Debutant</label>
+
+                                                                    <br>
+                                                                       
+                                                                    <input type="radio" id="intermediaire" name="niveau" value="intermediaire">
+
+                                                                    <label for="intermediaire"> Itermediaire</label>
+
+                                                                    <br>
+
+                                                                    <input type="radio" id="avance" name="niveau" value="avance">
+                                                                    <label for="avance"> avancè</label>
+
+                                                                    <br><br>
+
+                                                                    <p>
+
+                                                                        <label for="dateDebut">Date debutant souhaitèe</label>
+
+                                                                        <input type="date" id="datedebut" name="datedebut" min="2026-05-12">
+
+                                                                        </p>
++
+                                                                        <p>
+
+                                                                        <label for="motivation"> motivation</label>
+
+                                                                        <br><br>
+
+                                                                        <textarea id="motivation" name="motivation" rows="10" cols="50" maxlength="500" placeholder="Ecrire votre motivation ici">Je souhaite suive cette formation afin d'amèliorer mes competences en devloppement web. Mon objectif est d'apprendre HTML,CSS et javaScript pour crèer des sites modernes et professionnels.Je suis motivè aerieux, et prét à travailler réguilierement pour reussir cette formation. </textarea>
+
+                                                                        </p>
+
+                                                                        </fieldset>
+
+                                                                        <br>
+                                                                
+
+                                                                
+
+                                                                <!--GROUPE4-->
+
+                                                              <fieldset>
+                                                                 
+                                                                <legend>Option</legend>
+
+                                                                <p>
+                                                                    Modalitè
+                                                                </p>
+
+                                                                <input type="radio" id="presentiel" name="Modalitè" value="presentiel" required>
+
+                                                                <label for="presentiel"> Presentiel</label>
+
+                                                                <br>
+
+                                                                <input type="radio" id="ligne" name="Modalitè" value="ligne">
+
+                                                                <label for="ligne"> Enligne</label>
+
+                                                                <br>
+
+                                                                <input type="radio" id="hybride" name="Modalitè" value="hybride">
+                                                                
+                                                                <label for="hybride"> Hybride</label>
+
+                                                                
+
+                                                                <br><br>
+
+                                                                <p>
+
+                                                                    Horaire prèfèrè:
+
+                                                                    </p>
+
+                                                                    <input type="checkbox" id="matin" name="Horaire" value="matin">
+
+                                                                    <label for="matin">Matin</label>
+
+                                                                    <br>
+
+                                                                    <input type="checkbox" id="apresmidi" name="Horaire" value="apresmidi">
+
+                                                                    <label for="apres midi">Apres-midi</label>
+
+                                                                    
+
+                                                                        <br>
+
+                                                                        <input type="checkbox" id="soir" name="Horaire" value="soir">
+
+                                                                        <label for="soir"> Soir</label>
+
+                                                                        <br><br>
+
+                                                                        <input type="checkbox" id="newsletter" name="newsletter">
+
+                                                                        <label for="newsletter">Recevoir la newsletter</label>
+
+                                                                        </fieldset>
+
+                                                                        <br>
+
+                                                                <!--GROUPE5-->
+
+                                                                <legend>Validation</legend>
+
+                                                                <fieldset>
+
+                                                                    <p>
+
+                                                                        <input type="checkbox" id="condition" name="condition" required>
+
+                                                                        <label for="condition">J'accepte les condition générale*:</label>
+
+                                                                        </p>
+
+                                                                        <button type="submit"> Validation mon inscription</button>
+
+                                                                        <button type="reset">
+                                                                            Effacer
+                                                                        </button>
+
+                                                                          </fieldset>
+
+                                                                          </form>
+
+                                                                
+
+
+
+
+
+                                          </body>
+<                                         </html>
